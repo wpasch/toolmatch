@@ -138,7 +138,7 @@ async function attempt(tool) {
 // unverifiable. An answered request is not retried — a 404, a 403 or a
 // sign-in redirect is the server's position, and asking twice will not
 // change it.
-async function check(tool) {
+async function attemptWithRetry(tool) {
   const first = await attempt(tool);
   if (!first.retry) return first;
 
@@ -146,6 +146,83 @@ async function check(tool) {
   const second = await attempt(tool);
   if (second.retry) second.detail += " (twice)";
   return second;
+}
+
+// A 200 is worth only as much as the host's willingness to say 404.
+//
+// A client-routed site hands the same shell to every path it does not
+// recognise and lets the browser sort it out, so a removed page answers
+// exactly like a live one. firefly.adobe.com does this: ask it for
+// /definitely-not-a-real-path and it says 200. Nothing in a response like
+// that distinguishes the catalog's URL from a URL that stopped existing
+// last year, which means an `ok` on such a host is a guess wearing the
+// clothes of a check.
+//
+// So a path-bearing URL that answers is asked one more question: does this
+// host deny a sibling path that cannot exist? A host that says 404 has
+// earned the verification. A host that says 200 to anything has refused to
+// answer the only question being asked, which puts it with the challenges
+// and the sign-in walls rather than with the pages that verified.
+const CONTROL_SEGMENT = "zz-toolmatch-control-zz";
+// Keyed by the control URL, not the host: sibling paths live in different
+// directories, and two tools in one directory should share a single probe.
+const controls = new Map();
+
+function controlUrlFor(url) {
+  const parsed = new URL(url);
+  const segments = parsed.pathname.replace(/\/$/, "").split("/");
+  segments[segments.length - 1] = CONTROL_SEGMENT;
+  return parsed.origin + segments.join("/");
+}
+
+// true = denies missing pages, false = answers 200 to anything,
+// null = the probe itself never got an answer, which is evidence about the
+// probe and not about the catalog.
+async function deniesMissingPages(url) {
+  const control = controlUrlFor(url);
+  if (!controls.has(control)) {
+    controls.set(
+      control,
+      (async () => {
+        try {
+          const response = await fetch(control, {
+            redirect: "follow",
+            headers: { "user-agent": USER_AGENT, accept: "text/html,*/*" },
+            signal: AbortSignal.timeout(TIMEOUT_MS),
+          });
+          await response.body?.cancel();
+          if (response.ok) return false;
+          // A 404 or a 410 is the host drawing the distinction this asks
+          // about. A block or an outage is not — it is the same silence the
+          // real URL would have to answer for on its own.
+          return [404, 410].includes(response.status) ? true : null;
+        } catch {
+          return null;
+        }
+      })()
+    );
+  }
+  return controls.get(control);
+}
+
+async function check(tool) {
+  const result = await attemptWithRetry(tool);
+  if (result.state !== "ok") return result;
+
+  let hasPath;
+  try {
+    hasPath = new URL(tool.url).pathname.replace(/\/$/, "") !== "";
+  } catch {
+    return result;
+  }
+  // Only a path can be wrong about which page it names. A bare origin that
+  // answers has already proved the one thing being asked of it.
+  if (!hasPath) return result;
+
+  if ((await deniesMissingPages(tool.url)) === false) {
+    return { tool, state: "blocked", detail: "host answers 200 for any path" };
+  }
+  return result;
 }
 
 // A fixed pool of workers pulling from one shared queue, so a single slow
