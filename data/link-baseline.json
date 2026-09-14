@@ -1,6 +1,7 @@
 {
-  "note": "Catalog URLs that answer a link check with a bot challenge or a sign-in wall, so the page itself never arrives. Regenerate with: npm run links -- --save",
+  "note": "Catalog URLs that meet a link check with a bot challenge, a sign-in wall, or silence, so the page itself never arrives. Regenerate with: npm run links -- --save",
   "blocked": [
+    "adobe-express",
     "brainly",
     "canva-magic",
     "claude",

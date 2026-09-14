@@ -99,7 +99,20 @@ async function attempt(tool) {
     return { tool, state: "ok", detail: "" };
   } catch (error) {
     if (signal.aborted) {
-      return { tool, state: "dead", detail: `timed out after ${TIMEOUT_MS / 1000}s` };
+      // Silence is an answer the server chose, not the absence of a page.
+      // A host that completes a TLS handshake and then never replies is
+      // running bot mitigation that declines to say so out loud —
+      // www.adobe.com withholds its own front page this way, while
+      // firefly.adobe.com answers instantly. Calling that dead sends a human
+      // to check a URL their browser opens fine, which is the one result this
+      // check cannot afford. So it reads as unverifiable, exactly like the
+      // 403s, and the baseline decides whether it is news.
+      return {
+        tool,
+        state: "blocked",
+        detail: `no response within ${TIMEOUT_MS / 1000}s`,
+        retry: true,
+      };
     }
     // A header block too big for the client is still a server that answered,
     // which is the whole question being asked. Google in particular sends
@@ -108,7 +121,12 @@ async function attempt(tool) {
     if (error.cause?.code === "UND_ERR_HEADERS_OVERFLOW") {
       return { tool, state: "blocked", detail: "response headers exceed the client limit" };
     }
-    return { tool, state: "dead", detail: error.cause?.message ?? error.message };
+    return {
+      tool,
+      state: "dead",
+      detail: error.cause?.message ?? error.message,
+      retry: true,
+    };
   }
 }
 
@@ -116,15 +134,17 @@ async function attempt(tool) {
 // to do with the link: a connection reset, a DNS hiccup, a TLS handshake that
 // lost a race. Reporting a live site as dead is the one result that makes this
 // tool worse than not running it, so a network-level failure is always given a
-// second chance before it counts. An honest 404 is not retried — the server
-// already answered.
+// second chance before it counts, whether it would land as dead or merely as
+// unverifiable. An answered request is not retried — a 404, a 403 or a
+// sign-in redirect is the server's position, and asking twice will not
+// change it.
 async function check(tool) {
   const first = await attempt(tool);
-  if (first.state !== "dead" || /^HTTP /.test(first.detail)) return first;
+  if (!first.retry) return first;
 
   await new Promise((resolve) => setTimeout(resolve, 2000));
   const second = await attempt(tool);
-  if (second.state === "dead") second.detail += " (twice)";
+  if (second.retry) second.detail += " (twice)";
   return second;
 }
 
