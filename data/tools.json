@@ -46,8 +46,8 @@
         "brainstorm ideas",
         "practice interview questions"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (with ads); Go $8/mo; Plus $20/mo; Pro $200/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (unlimited text chats); Go $8/mo (may include ads); Plus $20/mo; Pro from $100/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -64,8 +64,8 @@
         "work through a problem step by step",
         "summarize dense material"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Pro $20/mo ($17/mo annual); Max $100-200/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Pro $20/mo ($17/mo billed annually); Max from $100/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -75,15 +75,15 @@
       "category": "research",
       "tagline": "AI answer engine that cites its sources as you research.",
       "description": "Ask a question and get a short synthesized answer with linked citations, so you can check where each claim came from. Useful for early-stage research.",
-      "tags": ["freemium", "beginner-friendly", "mobile", "no-signup"],
+      "tags": ["freemium", "beginner-friendly", "mobile", "no-signup", "student-discount"],
       "useCases": [
         "find sources for a paper",
         "get a quick briefing on a topic",
         "compare options with citations",
         "check a fact against sources"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (unlimited standard searches); Pro $20/mo; Education Pro $10/mo for verified students; Max $200/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Pro $17/mo billed annually; Max $167/mo billed annually; discounted Education Pro for verified university students" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -93,15 +93,15 @@
       "category": "research",
       "tagline": "Upload your sources and ask questions grounded only in them (formerly NotebookLM).",
       "description": "A study tool that answers questions using only the documents you upload, with citations back to the exact passage. Can also generate summaries and audio overviews.",
-      "tags": ["freemium", "beginner-friendly"],
+      "tags": ["freemium", "beginner-friendly", "student-discount"],
       "useCases": [
         "study from lecture notes and readings",
         "ask questions about a set of PDFs",
         "generate a study guide from your materials",
         "turn readings into an audio overview"
       ],
-      "pricing": { "model": "freemium", "note": "Free (100 notebooks, 50 chats/day); Plus $4.99/mo, Pro $19.99/mo via Google AI plans (now branded 'Gemini Notebook')" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Google AI Plus $4.99/mo, Pro $19.99/mo, Ultra from $99.99/mo; Google AI Pro free for a year for eligible students" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -118,8 +118,8 @@
         "adjust tone for emails and cover letters",
         "proofread before submitting"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Pro $12/mo" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free tier (grammar and spelling, 100 AI prompts/mo); Pro $12/mo; education discounts for institutions" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -136,8 +136,8 @@
         "summarize an article",
         "vary tone in a draft"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Premium $8.33/mo billed annually ($19.95/mo monthly)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (paraphrase up to 100 words in 2 modes); Premium $8.33/mo billed annually; student plans available" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -154,8 +154,8 @@
         "write tests faster",
         "get unstuck on a bug"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (2,000 completions/mo); Pro $10/mo; Pro+ $39/mo; free Pro for verified students" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free tier (2,000 completions and 50 chat requests/mo); Pro $10/mo; Pro+ $39/mo; Max $100/mo; Copilot Student free for verified students" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -172,8 +172,8 @@
         "understand a new codebase",
         "refactor with context"
       ],
-      "pricing": { "model": "freemium", "note": "Free Hobby tier; Pro $20/mo" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free tier (limited agent and chat requests); Plus $8/mo (Grok models only); Premium $30/mo; Super $100/mo; Ultra $200/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -190,8 +190,8 @@
         "generate images for a project",
         "create social media graphics"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Pro $18/mo ($144/yr); Business $25/user/mo; free via Canva for Education (K-12) or Campus" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Pro $144/yr; Business $250/yr per person; free for K-12 through Canva for Education, with higher-education plans for colleges" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -208,8 +208,8 @@
         "search back through what was said",
         "summarize an interview"
       ],
-      "pricing": { "model": "freemium", "note": "Free (300 min/mo, 30 min/conversation); Pro $8.33/mo annually ($16.99 monthly, 1,200 min); Business $19.99/user/mo annually" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free Basic plan; Pro $16.99/mo or $8.33/mo billed annually; Business $19.99/user/mo billed annually" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -226,8 +226,8 @@
         "analyze images, PDFs, and charts",
         "research a topic with follow-up questions"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Google AI Pro $19.99/mo (often free for students); Ultra from $99.99/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Google AI Plus $4.99/mo; Pro $19.99/mo (free for a year for eligible students); Ultra from $99.99/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -244,8 +244,8 @@
         "build formulas and analyze data in Excel",
         "generate slide content in PowerPoint"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Microsoft 365 Premium ~$19.99/mo adds Office AI (replaced the retired standalone Copilot Pro)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Microsoft 365 Premium $19.99/mo or $199.99/yr adds Copilot in Office apps" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -262,8 +262,8 @@
         "generate images",
         "get quick explanations with a casual tone"
       ],
-      "pricing": { "model": "freemium", "note": "Limited free tier; SuperGrok Lite ~$10/mo, SuperGrok ~$30/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Plus $8/mo ($80/yr); Premium $30/mo; Super $100/mo; Ultra $200/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -280,8 +280,8 @@
         "draft and edit writing at no cost",
         "reason step by step through a hard question"
       ],
-      "pricing": { "model": "free", "note": "Chat app free with no message caps; API is pay-per-token (~$0.14/M input)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "free", "note": "Chat app free; API is pay-per-token (Flash from $0.15-0.30 per 1M input tokens)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -291,15 +291,15 @@
       "category": "writing",
       "tagline": "Rewrites your sentences for tone, length, and clarity.",
       "description": "A browser extension and editor that suggests alternative phrasings for what you've written, plus summaries and grammar fixes. Aimed at making your own drafts read better.",
-      "tags": ["freemium", "beginner-friendly", "browser-extension"],
+      "tags": ["freemium", "beginner-friendly", "browser-extension", "student-discount"],
       "useCases": [
         "rephrase awkward sentences",
         "make an email sound more professional",
         "shorten or expand a passage",
         "summarize an article or PDF"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (10 rewrites/day); Advanced ~$6.99/mo; Unlimited ~$19.99/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (10 rewrites/day); Advanced $6.99/mo ($4.89 billed annually); Unlimited $9.99/mo ($6.99 billed annually); student discount with a .edu email" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -316,8 +316,8 @@
         "repurpose one piece into many formats",
         "draft social media campaigns"
       ],
-      "pricing": { "model": "paid", "note": "No free plan; 7-day trial; Pro ~$59-69/mo; Business is custom-priced" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No free plan; 7-day trial; Pro $69/mo or $59/mo billed yearly; Business is custom-priced" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -334,8 +334,8 @@
         "expand a rough draft into full prose",
         "rewrite a passage in a different style"
       ],
-      "pricing": { "model": "paid", "note": "No permanent free plan; trial credits; Hobby & Student $19/mo, Professional $29/mo, Max $59/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No permanent free plan; free trial, no card; Hobby & Student $10/mo, Professional $22/mo, Max $44/mo; up to 50% off yearly" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -345,15 +345,15 @@
       "category": "writing",
       "tagline": "In-depth style and grammar editor for long-form writing.",
       "description": "A grammar and style checker with detailed reports on readability, pacing, overused words, and sentence structure. Popular with authors and thesis writers who want more than a quick proofread.",
-      "tags": ["freemium", "beginner-friendly", "browser-extension"],
+      "tags": ["freemium", "beginner-friendly", "browser-extension", "student-discount"],
       "useCases": [
         "run a deep style check on a long draft",
         "find overused words and repeated sentence starts",
         "improve readability and pacing",
         "proofread a thesis or report chapter"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (limited); Premium ~$10-12/mo billed annually; lifetime ~$399" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (limited); Premium $30/mo or $10/mo billed yearly; Premium Pro $36/mo or $12/mo billed yearly; lifetime from $399; students 25% off yearly plans" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -370,8 +370,8 @@
         "prototype an idea from a prompt",
         "collaborate on code in real time"
       ],
-      "pricing": { "model": "freemium", "note": "Free Starter plan (limited agent credits); Core $20-25/mo including $20 usage credits" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Starter plan (Free Mode, 1 published app); Core $20/mo ($18 billed annually); Pro $100/mo ($90 billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -406,8 +406,8 @@
         "prototype a landing page quickly",
         "generate a starting point for a frontend"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan ($5/mo credits); Premium $20/mo ($20 credits); Team $30/user/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan ($5 one-time credits for new users, 7 messages/day); Plus from $30/user/mo; Business $100/user/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -424,8 +424,8 @@
         "iterate on a full-stack project in the browser",
         "deploy a small app quickly"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (1M tokens/mo, 300K daily cap); Pro $25/mo (10M tokens); Teams $30/member" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (daily limits, no card); Pro $25/mo or $18/mo billed annually; Teams $30/member or $27 billed annually" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -442,8 +442,8 @@
         "find papers relevant to a research question",
         "generate a structured research report"
       ],
-      "pricing": { "model": "freemium", "note": "Free Basic (2 reports/mo); Plus $10-12/mo; Pro ~$49/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Basic (unlimited search and summaries, limited reports); Plus $11/mo billed annually; Pro from $39/mo billed annually; Scale above that" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -453,15 +453,15 @@
       "category": "research",
       "tagline": "AI search engine that answers questions from peer-reviewed research.",
       "description": "Ask a yes/no or open research question and get an answer synthesized from scientific papers, with a 'consensus meter' showing how much the literature agrees. Draws on 200M+ papers.",
-      "tags": ["freemium", "beginner-friendly", "mobile"],
+      "tags": ["freemium", "beginner-friendly", "mobile", "student-discount"],
       "useCases": [
         "check what research says about a claim",
         "find evidence for both sides of a debate",
         "get citations for a paper",
         "gauge scientific consensus on a topic"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (limited); Pro ~$10/mo; Deep ~$45/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (basic search, 10 Pro messages/mo); Pro $12/mo or $144/yr; Deep $45/mo or $540/yr; up to 40% off for students and faculty" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -478,8 +478,8 @@
         "find papers that cite or relate to one you have",
         "summarize a PDF's methods and findings"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (100 credits/mo); Premium $12-20/mo; higher tiers to $200/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free sign-up with limited use; Premium $20/mo or $12/mo billed annually; Advanced $90/mo ($70 annually); Max $200/mo ($160 annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -496,8 +496,8 @@
         "track a research area over time",
         "visualize how papers cite each other"
       ],
-      "pricing": { "model": "freemium", "note": "Free Forever tier (most features); RR+ ~$10/mo, cheaper in many countries" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Forever tier (unlimited searches, up to 50 seed articles); RR+ $12.50/mo or $10/mo billed annually, cheaper in many countries" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -507,15 +507,15 @@
       "category": "learning",
       "tagline": "Computational engine for math, science, and data questions.",
       "description": "Type a math problem, equation, or factual query and get a computed answer, often with step-by-step solutions on the Pro tier. Strong for calculus, algebra, chemistry, and unit conversions.",
-      "tags": ["freemium", "beginner-friendly", "student-discount", "mobile", "api"],
+      "tags": ["freemium", "beginner-friendly", "mobile", "api"],
       "useCases": [
         "solve and check math homework",
         "see step-by-step working for a problem",
         "compute integrals, derivatives, and matrices",
         "look up scientific and statistical data"
       ],
-      "pricing": { "model": "freemium", "note": "Free for answers; Pro ~$5/mo (student) to ~$7/mo for step-by-step; 30% student discount" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free for answers; Pro $9.99/mo or $5/mo billed annually; Pro Premium $12/mo or $8.25/mo billed annually; students can pay by semester" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -532,8 +532,8 @@
         "generate practice tests before an exam",
         "get step-by-step explanations for problems"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (with ads); Quizlet Plus ~$3/mo billed annually ($7.99/mo monthly)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (with ads); Quizlet Plus $35.99/yr; Plus Unlimited $44.99/yr; Family $83.99/yr" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -550,8 +550,8 @@
         "work through algebra and calculus practice",
         "understand a worked example from a textbook"
       ],
-      "pricing": { "model": "freemium", "note": "Free for basic steps; Photomath Plus $9.99/mo or $69.99/yr for animated tutorials" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Basic plan; Photomath Plus $9.99/mo or $69.99/yr" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -568,8 +568,8 @@
         "review vocabulary with spaced repetition",
         "get explanations for why an answer was wrong"
       ],
-      "pricing": { "model": "freemium", "note": "Free (with ads); Super ~$7/mo annually; Max $29.99/mo or ~$168/yr for AI features" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free with ads; Super subscription with a 1-week free trial, priced in the app; Max adds AI features" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -587,7 +587,7 @@
         "prepare for a test with a study coach"
       ],
       "pricing": { "model": "freemium", "note": "Khan Academy core is free; Khanmigo for learners $4/mo or $44/yr; free for teachers", "paidFeatures": ["ai","tutor","tutoring","khanmigo"], "freeAccess": "Khan Academy core is free; Khanmigo costs learners $4/month or $44/year. Free for teachers.", "freeAudiences": ["teacher"] },
-      "pricingChecked": "2026-09-03",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -605,7 +605,7 @@
         "explore visual styles for a brand"
       ],
       "pricing": { "model": "paid", "note": "No free tier; Basic $10/mo, Standard $30/mo, Pro $60/mo, Mega $120/mo (20% off annual)" },
-      "pricingChecked": "2026-09-03",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -622,8 +622,8 @@
         "create text effects and graphics",
         "make short generative video clips"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (25 credits/mo); Standard $9.99/mo, Pro $19.99/mo, higher tiers above" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free daily generations without a plan; Standard $9.99/mo; Pro $19.99/mo; Pro Plus $49.99/mo; Premium $199.99/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -640,8 +640,8 @@
         "create social graphics with captions baked in",
         "design mockups that need labels"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (10 slow credits/week); Basic ~$8/mo, Plus ~$15-20/mo, Pro ~$40/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free accounts get weekly credits; Plus $20/mo ($15 billed annually); Pro $60/mo ($42 annually); Team $30/user/mo ($20 annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -658,8 +658,8 @@
         "control composition with reference images",
         "iterate on a visual style"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (150 tokens/day, outputs public); Essential ~$12/mo, Premium ~$30/mo, Ultimate ~$60/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Essential $12/mo, Premium $30/mo, Ultimate $60/mo (up to 20% off yearly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -676,8 +676,8 @@
         "produce scalable graphics for print",
         "design brand assets in a set style"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (50 images/day, outputs public); Basic $12/mo, Pro from $20/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (limited credits, outputs public); Basic $12/mo ($10 billed annually); Pro from $20/mo ($16 billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -687,15 +687,15 @@
       "category": "design",
       "tagline": "Industry-standard collaborative interface design tool.",
       "description": "Browser-based UI/UX design and prototyping with real-time collaboration, now with AI features for generating designs, editing, and prototyping. The free tier is enough for individual learning.",
-      "tags": ["freemium", "beginner-friendly", "team", "browser-extension"],
+      "tags": ["freemium", "beginner-friendly", "team", "browser-extension", "student-discount"],
       "useCases": [
         "design app and website interfaces",
         "build clickable prototypes",
         "collaborate on designs with others in real time",
         "learn UI design with free files and templates"
       ],
-      "pricing": { "model": "freemium", "note": "Free Starter (3 files, 500 AI credits/mo); Professional $16/user/mo annually ($20 monthly)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Starter (150 AI credits/day, up to 500/mo); Professional full seat $16/mo; free education plan for students and teachers" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -712,8 +712,8 @@
         "design a marketing site visually",
         "prototype a site that's actually live"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (Framer subdomain); Basic ~$10/mo, Pro ~$30/mo (billed annually)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (Framer subdomain, 500 AI credits); Basic $10/mo, Pro $30/mo (billed yearly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -766,8 +766,8 @@
         "restyle a deck without manual formatting",
         "build a simple one-page website"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (400 one-time credits); Plus ~$8-9/mo, Pro ~$15-18/mo (billed annually)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (400 credits at signup, up to 10 slides per prompt); Plus $9/seat/mo, Pro $18/seat/mo (billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Start with a topic prompt or pasted outline, then edit the generated deck."
     },
@@ -778,15 +778,15 @@
       "category": "presentations",
       "tagline": "Presentation tool where slides auto-arrange as you add content.",
       "description": "Uses 'smart templates' that keep slides balanced and on-brand automatically, plus AI generation from a prompt. Aimed at business decks. No free tier beyond a trial.",
-      "tags": ["paid", "team"],
+      "tags": ["paid", "team", "student-discount"],
       "useCases": [
         "build a polished business deck quickly",
         "keep slides consistent and on-brand",
         "avoid manual alignment and layout work",
         "generate a first-draft deck from a prompt"
       ],
-      "pricing": { "model": "paid", "note": "14-day trial, no free tier; Pro $12/user/mo annually ($45 monthly); Team $40/user/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "Free trial, no free tier (free plans for students); Pro $14.50/mo billed annually ($45 monthly); Team $40/user/mo annually" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Start with smart slide templates or an AI prompt; the trial is time-limited."
     },
@@ -804,8 +804,8 @@
         "rewrite and reformat existing slides",
         "keep working in PowerPoint with AI help"
       ],
-      "pricing": { "model": "paid", "note": "No free plan; Basic $10/user/mo annually ($15 monthly); Pro $20/user/mo annually" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No free plan; 7-day free trial; Basic $10/user/mo annually ($15 monthly); Pro $20/user/mo annually ($25 monthly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Requires Google Slides or PowerPoint; works as an add-on inside those apps."
     },
@@ -824,7 +824,7 @@
         "create a custom voice"
       ],
       "pricing": { "model": "freemium", "note": "Free tier (10k credits/mo, no commercial use); Starter $6/mo, Creator $22/mo, Pro $99/mo" },
-      "pricingChecked": "2026-09-08",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -841,8 +841,8 @@
         "clean up recorded audio",
         "make a video from a screen recording"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (60 min/mo, watermarked); Hobbyist ~$16/mo, Creator ~$24/mo (billed annually)" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free plan; Hobbyist $24/mo ($16 billed annually); Creator $35/mo ($24 annually); Business $65/mo ($50 annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -859,8 +859,8 @@
         "turn lyrics you wrote into a track",
         "experiment with musical styles"
       ],
-      "pricing": { "model": "freemium", "note": "Free (~50 credits/day, non-commercial); Pro ~$8-10/mo, Premier ~$24-30/mo (commercial use)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (50 credits/day, free models only); Pro $10/mo ($8 billed yearly); Premier $30/mo ($24 billed yearly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -877,8 +877,8 @@
         "remove or replace a video background",
         "create effects shots without a full production"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (125 one-time credits); Standard $15/mo, Pro $35/mo (20% off annual)" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free tier (125 one-time credits); Standard $15/mo, Pro $35/mo, Max $95/mo (20% off annual)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -895,8 +895,8 @@
         "translate a video into other languages",
         "create a spokesperson avatar"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (~3 videos/mo, watermarked); Creator $29/mo, Pro $49/mo, Business $149/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan; Creator $29/mo, Pro $49/mo, Business $149/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -913,8 +913,8 @@
         "auto-caption vertical clips",
         "find the best moments in a recording"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (60 min/mo, watermarked, 3-day expiry); Starter $15/mo, Pro $29/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (60 credits/mo); Starter $15/mo; Pro $29/mo or $14.50/mo billed annually" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -931,8 +931,8 @@
         "remove a background without a green screen",
         "add effects and transitions quickly"
       ],
-      "pricing": { "model": "freemium", "note": "Free (1080p export, basic AI); Standard $9.99/mo; Pro $19.99/mo or $179.99/yr" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (basic editing tools and templates); Pro $19.99/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -949,8 +949,8 @@
         "generate and organize meeting notes",
         "auto-fill database properties"
       ],
-      "pricing": { "model": "paid", "note": "Limited trial on Free/Plus; full AI bundled into Business plan at $20/member/mo (annual)" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "paid", "note": "Free and Plus ($10/member/mo) include an AI trial; full AI in Business at $20/member/mo (billed yearly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Requires a Notion workspace; the catalog recommends it for people who already use Notion."
     },
@@ -961,15 +961,15 @@
       "category": "productivity",
       "tagline": "AI calendar that auto-schedules tasks, habits, and focus time.",
       "description": "Connects to your Google Calendar and automatically blocks time for your to-dos, recurring habits, and deep work, rescheduling around meetings as things change.",
-      "tags": ["freemium", "beginner-friendly", "team"],
+      "tags": ["freemium", "beginner-friendly", "team", "student-discount"],
       "useCases": [
         "automatically block focus time on your calendar",
         "make sure recurring habits get scheduled",
         "defend deep-work time from meetings",
         "keep task deadlines realistic"
       ],
-      "pricing": { "model": "freemium", "note": "Free Lite plan (1 calendar, 1 week ahead); Starter $10/seat/mo, Business $15/seat/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Lite plan; Starter $10/seat/mo, Business $15/seat/mo (billed yearly); 50% off for 12 months for students and educators" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -986,8 +986,8 @@
         "reschedule automatically when plans slip",
         "see whether deadlines are actually achievable"
       ],
-      "pricing": { "model": "paid", "note": "No free plan; 7-day trial; Pro ~$19/seat/mo, Business ~$29/seat/mo (cheaper annually)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No free plan; free trial; Pro AI $19/seat/mo, Business AI $29/seat/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1004,8 +1004,8 @@
         "search across past meetings by keyword",
         "share meeting notes with people who missed it"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (unlimited transcription, 400 min storage/team); Pro $10/seat/mo, Business $19/seat/mo (annual)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (unlimited transcription, 400 min storage); Pro $10/seat/mo, Business $19/seat/mo (billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1022,8 +1022,8 @@
         "clip and share key moments from a call",
         "stop taking notes manually during meetings"
       ],
-      "pricing": { "model": "freemium", "note": "Free (unlimited recording, 5 AI summaries/mo); Premium ~$15-19/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free forever (unlimited recordings and summaries); Premium $20/mo ($16 billed annually); Team $19/user/mo ($15 annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1033,15 +1033,15 @@
       "category": "meetings",
       "tagline": "Bot-free notetaker that enhances the notes you type yourself.",
       "description": "Runs on your computer without joining calls as a bot: you jot rough notes during the meeting and Granola combines them with the transcript into a clean summary afterward.",
-      "tags": ["freemium", "beginner-friendly"],
+      "tags": ["freemium", "beginner-friendly", "student-discount"],
       "useCases": [
         "take meeting notes without a bot in the call",
         "turn rough notes into a clean summary",
         "keep a searchable record of every meeting",
         "ask questions across past meeting notes"
       ],
-      "pricing": { "model": "freemium", "note": "Free Basic (25-note history cap); Business $14/user/mo (unlimited)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free Basic (limited meeting history); Business $14/user/mo; 12 months of Business free for students in the US, UK and Canada" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1058,8 +1058,8 @@
         "transcribe calls in 30+ languages",
         "review a call you couldn't attend"
       ],
-      "pricing": { "model": "freemium", "note": "Free (unlimited recordings, 10 AI notes/mo, 3 uploads/mo); Pro ~$18/seat/mo (annual)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (unlimited recordings and transcription); Pro $18/seat/mo, Business $29/seat/mo (billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1076,8 +1076,8 @@
         "check how well your resume matches a job description",
         "generate resume bullet points"
       ],
-      "pricing": { "model": "freemium", "note": "Free (tracking + basic builder); Teal+ ~$9/wk or ~$29/mo (unlimited AI)", "paidFeatures": ["ai"], "freeAccess": "Tracking and the basic resume builder are free; AI features are paid." },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free forever (most tools); Teal+ $13/week, $29 per 30 days or $79 per 90 days", "paidFeatures": ["ai"], "freeAccess": "Tracking and the basic resume builder are free; AI features are paid." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1094,8 +1094,8 @@
         "match resume keywords to a job posting",
         "write a targeted cover letter"
       ],
-      "pricing": { "model": "freemium", "note": "Free (1 resume, 3 PDF downloads); Pro $29/mo; Lifetime $149 one-time" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (1 resume, 1 AI interview, 3 PDF downloads); Pro $29/mo; Lifetime $149 one-time" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1112,8 +1112,8 @@
         "catch ATS formatting problems",
         "optimize your LinkedIn profile"
       ],
-      "pricing": { "model": "freemium", "note": "Free (5 scans/mo); ~$49.95/mo or ~$89.95/quarter for unlimited + AI" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (5 resume scans/mo); $49.95/mo or $89.95/quarter for unlimited scans and AI" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1130,8 +1130,8 @@
         "rehearse for a specific role",
         "prepare stories using the STAR method"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; paid from ~$99-149/mo (cheaper quarterly/annually)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan for prep (no live CoPilot); Pro from $25/mo unlocks live Interview CoPilot" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1148,8 +1148,8 @@
         "sync data between two apps",
         "build a simple AI agent that runs on a trigger"
       ],
-      "pricing": { "model": "freemium", "note": "Free (100 tasks/mo, 2-step Zaps); Professional $29.99/mo; Team $103.50/mo (33% off annual)" },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free forever (100 tasks/mo, two-step Zaps); Professional from $19.99/mo; Team from $69/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1166,8 +1166,8 @@
         "automate a workflow with conditional logic",
         "connect an app that has no Zapier integration"
       ],
-      "pricing": { "model": "freemium", "note": "Free (1,000 credits/mo, 2 scenarios); Core ~$12/mo, Pro ~$21/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free (1,000 credits/mo); Core $12/mo, Pro $21/mo, Teams $38/mo (billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1184,8 +1184,8 @@
         "connect internal tools and APIs",
         "automate data pipelines"
       ],
-      "pricing": { "model": "freemium", "note": "Self-hosted Community edition is free; Cloud from ~€20-24/mo (Starter), Pro ~€60/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free self-hosted Community Edition; Cloud Starter $20/mo, Pro $50/mo (billed annually)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "advanced"
     },
     {
@@ -1195,15 +1195,15 @@
       "category": "automation",
       "tagline": "No-code builder for AI-heavy automation workflows.",
       "description": "A visual canvas for chaining AI steps — scraping, summarizing, classifying, drafting — into repeatable workflows. Aimed at automating knowledge work rather than app-to-app plumbing.",
-      "tags": ["freemium", "team", "advanced"],
+      "tags": ["paid", "team", "advanced"],
       "useCases": [
         "automate research and summarization tasks",
         "build a workflow that processes a list of inputs with AI",
         "scrape and enrich data at scale",
         "draft content from a repeatable process"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (5k credits/mo, 1 seat, 1 trigger); Pro from $37/mo (scales with credits)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No free plan; 14-day free trial; Pro from $37/mo (scales with credits)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1220,8 +1220,8 @@
         "qualify and route inbound leads",
         "automate a workflow that needs judgment"
       ],
-      "pricing": { "model": "paid", "note": "No permanent free plan; 7-day trial; Plus $49.99/mo, Pro $99.99/mo (credit-metered)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No permanent free plan; $50 in free credits for 7 days; Team $49.99/mo for 5,000 credits" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "advanced"
     },
     {
@@ -1238,8 +1238,8 @@
         "turn a voice note into structured tasks",
         "pull action items out of a forwarded email"
       ],
-      "pricing": { "model": "freemium", "note": "Free Beginner (5 personal projects); Pro $4/mo billed annually (adds AI)", "paidFeatures": ["ai","voice"], "freeAccess": "Five personal projects free; AI Assist and voice-to-task require a paid plan." },
-      "pricingChecked": "2026-09-08",
+      "pricing": { "model": "freemium", "note": "Free Beginner (5 personal projects); Pro $5/mo billed yearly; Business $8/user/mo billed yearly", "paidFeatures": ["ai","voice"], "freeAccess": "Five personal projects free; AI Assist and voice-to-task require a paid plan." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1256,8 +1256,8 @@
         "brainstorm with AI in a mind map",
         "collaborate on docs and tasks in one place"
       ],
-      "pricing": { "model": "freemium", "note": "Free (unlimited projects, ~3,000 AI credits); Pro from ~$8-10/mo annually" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free forever (2 users); Pro $10/mo; Business $25/mo; Max $100/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1310,8 +1310,8 @@
         "analyze uploaded documents",
         "write and run code in chat"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier; Pro $14.99/mo ($6.99 for verified students up to 12 months); Team $24.99/user/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier; Pro $14.99/mo ($5.99 for verified students, up to 12 months); Team $24.99/user/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1329,7 +1329,7 @@
         "export an AI deck to PowerPoint"
       ],
       "pricing": { "model": "freemium", "note": "Free Starter (100 credits, 20 slides); Pro $20/mo annually; Gold $100/mo annually" },
-      "pricingChecked": "2026-09-03",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Start with a prompt or uploaded document; supports PowerPoint export."
     },
@@ -1347,8 +1347,8 @@
         "get business-card and social templates in one style",
         "explore logo directions before hiring a designer"
       ],
-      "pricing": { "model": "paid", "note": "Design free; downloads paid: Basic $20 one-time, Premium $65 one-time, Brand Kit $96/yr" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "Design free; downloads paid: Basic logo $35 one-time, Premium $72 one-time, Brand Kit $96/yr" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1365,8 +1365,8 @@
         "see how a paper is cited by others",
         "build a reading list with a free API"
       ],
-      "pricing": { "model": "free", "note": "Completely free; nonprofit (Allen Institute for AI); free API available" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "free", "note": "Completely free; nonprofit (Ai2); free API available" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1384,7 +1384,7 @@
         "try an open-weight model before self-hosting"
       ],
       "pricing": { "model": "free", "note": "Free to use at chat.qwen.ai; API credits sold separately through Alibaba Cloud" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1402,7 +1402,7 @@
         "use an assistant inside chat apps you already have"
       ],
       "pricing": { "model": "free", "note": "Free; no paid tier" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1419,8 +1419,8 @@
         "find passive voice and long sentences",
         "simplify writing for a general audience"
       ],
-      "pricing": { "model": "freemium", "note": "Free web editor, no account needed; desktop app $19.99 one-time; Editor Plus is a subscription with a 2-week free trial", "paidFeatures": ["ai","rewrite","rewriting"], "freeAccess": "Web readability editor is free; AI rewriting requires Editor Plus." },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free web tools, no account needed; Hemingway Editor Plus subscription with a 2-week free trial; Classic desktop app", "paidFeatures": ["ai","rewrite","rewriting"], "freeAccess": "Web readability editor is free; AI rewriting requires Editor Plus." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1438,7 +1438,7 @@
         "rephrase an awkward sentence"
       ],
       "pricing": { "model": "freemium", "note": "Free tier; Premium $24.90/mo, $5.83/mo billed annually at $69.90/yr, or $4.99/mo on a two-year plan" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1448,15 +1448,15 @@
       "category": "coding",
       "tagline": "Describe an app in plain language and get a working web app.",
       "description": "Builds and hosts a full web app from a chat prompt, covering the front end, the database and the deploy. Useful for a project demo when you can read code but would rather not write all of it.",
-      "tags": ["freemium", "beginner-friendly"],
+      "tags": ["freemium", "beginner-friendly", "student-discount"],
       "useCases": [
         "build a project demo without setting up a stack",
         "prototype an app idea quickly",
         "spin up a personal site with a database",
         "read generated code to learn from it"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier with 5 build credits/day, up to 30/mo; Pro $25/mo with 100 credits; Business $50/mo; two months free billed yearly" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free tier with 5 build credits/day, up to 30/mo; Pro $25/mo with 100 credits; Business $50/mo; two months free billed yearly; student discount" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1473,8 +1473,8 @@
         "work with a local or open-weight model",
         "keep AI edits in reviewable git commits"
       ],
-      "pricing": { "model": "free", "note": "Free and open source; you pay your own LLM provider for API usage", "freeAccess": "Software is free; provider API usage is paid. The catalog also lists local-model support." },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "free", "note": "Free and open source (Apache 2.0); you pay your own LLM provider for API usage", "freeAccess": "Software is free; provider API usage is paid. The catalog also lists local-model support." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "advanced",
       "setup": "Runs in a terminal against an existing repository. Bring a model provider API key; the catalog also lists local-model support."
     },
@@ -1493,7 +1493,7 @@
         "start a literature review visually"
       ],
       "pricing": { "model": "freemium", "note": "Free tier with 5 graphs/mo; Academic $6/mo billed annually; Business $20/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1503,15 +1503,15 @@
       "category": "research",
       "tagline": "Shows whether later papers support or dispute a claim.",
       "description": "Sorts citations into supporting, mentioning and contrasting, so you can tell whether a finding held up rather than only how often it was cited. The free tier searches papers but locks the Assistant.",
-      "tags": ["freemium", "advanced"],
+      "tags": ["paid", "advanced"],
       "useCases": [
         "check whether a finding has been replicated",
         "see who disputes a paper",
         "weigh a source before citing it",
         "audit a reference list for retractions"
       ],
-      "pricing": { "model": "freemium", "note": "Free Connect tier with 25 credits/mo, no Assistant or Search; Basic $20/mo and Pro $50/mo billed annually; 7-day trial" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "paid", "note": "No free plan; 7-day free trial; Basic $12/mo and Pro $40/mo billed yearly" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1528,8 +1528,8 @@
         "iterate on a visual idea in real time",
         "try several image models in one place"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier with 100 compute units/day; paid Basic, Pro and Max tiers add monthly unit allowances and a commercial licence; prices not listed publicly" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free tier with 100 compute units/day; Pro $35/mo ($21 billed annually); higher tiers up to $200/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1546,8 +1546,8 @@
         "remove the background from a photo",
         "resize one design for several platforms"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan with basic tools and limited assets; Premium $9.99/mo with 250 generative credits; Firefly Pro $19.99/mo; education discounts available", "paidFeatures": ["ai","generate","generative"], "freeAccess": "Basic templates, fonts and stock are free; generative credits require Premium." },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free plan with basic tools and limited assets; Premium $9.99/mo with 250 generative credits; Firefly Pro $19.99/mo; student and educator plans", "paidFeatures": ["ai","generate","generative"], "freeAccess": "Basic templates, fonts and stock are free; generative credits require Premium." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1565,7 +1565,7 @@
         "explore layouts before building anything"
       ],
       "pricing": { "model": "freemium", "note": "Free tier with 3 AI generations/mo and 2 projects; Pro $12/mo billed annually; Business $39/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1583,7 +1583,7 @@
         "get a first-draft deck to edit"
       ],
       "pricing": { "model": "freemium", "note": "Free tier with 12 presentations/yr; Pro $10/mo billed annually at $120/yr; Premium $20.83/mo at $250/yr" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner",
       "setup": "Requires Google Slides; runs as an add-on and accepts pasted text or an outline."
     },
@@ -1601,8 +1601,8 @@
         "share a deck by link and see who opened it",
         "present without installing software"
       ],
-      "pricing": { "model": "freemium", "note": "Free forever for up to 5 members with 100 AI credits; Plus €10/mo; Team €15/mo; Business €20/mo, cheaper billed yearly" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free forever for up to 5 members with 100 AI credits; Plus €10/mo; Team €15/mo; Business €20/mo, billed yearly" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1620,7 +1620,7 @@
         "clean up the audio on a recording"
       ],
       "pricing": { "model": "freemium", "note": "Free tier; Creator $12/user/mo, Pro $22, Studio $39, all billed yearly" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1637,8 +1637,8 @@
         "record a presentation you can re-edit as text",
         "build a short training or demo video"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan with 10 min/mo, watermarked; Starter $29/mo, about $18/mo billed annually; Creator $89/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free plan with 10 min/mo, watermarked; Starter $29/mo; Pro $89/mo" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1648,15 +1648,15 @@
       "category": "productivity",
       "tagline": "Small free tools that break overwhelming tasks into steps.",
       "description": "A set of single-purpose tools for when starting is the hard part: Magic ToDo splits a task into as many steps as you ask for, Estimator guesses how long it will take, Formalizer adjusts tone.",
-      "tags": ["free", "beginner-friendly", "no-signup", "mobile"],
+      "tags": ["freemium", "beginner-friendly", "no-signup", "mobile"],
       "useCases": [
         "break a vague assignment into concrete steps",
         "estimate how long a task will take",
         "rewrite a message in a different tone",
         "get unstuck on a task you keep putting off"
       ],
-      "pricing": { "model": "free", "note": "Free on the web; small one-off charge for the iOS and Android apps; donations optional" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free on the web, no ads; Goblin Tools Pro is a low-cost monthly subscription for a few advanced features" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1666,15 +1666,15 @@
       "category": "productivity",
       "tagline": "Keyboard launcher for apps and snippets, with AI on the paid tier.",
       "description": "Replaces the system launcher with a command bar for apps, clipboard history, snippets and window management. Raycast AI is a paid feature, not part of the free tier. Mac first, with a Windows version in beta.",
-      "tags": ["freemium", "advanced"],
+      "tags": ["freemium", "advanced", "student-discount"],
       "useCases": [
         "ask an AI question without leaving the keyboard",
         "search files and apps quickly",
         "reuse snippets and clipboard history",
         "run scripts from one command bar"
       ],
-      "pricing": { "model": "freemium", "note": "Free core app, no AI; Pro $10/mo or $8/mo billed annually adds Raycast AI; Advanced AI add-on +$8/mo", "paidFeatures": ["ai"], "freeAccess": "Core launcher is free; Raycast AI requires Pro." },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free core app, no AI; Pro $10/mo adds Raycast AI; Plus $20/mo; Max $50/mo; students get 50% off Pro", "paidFeatures": ["ai"], "freeAccess": "Core launcher is free; Raycast AI requires Pro." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate",
       "setup": "Desktop launcher. Mac first; the catalog lists the Windows version as beta. AI requires the paid tier."
     },
@@ -1728,8 +1728,8 @@
         "keep a short daily practice habit",
         "brush up on statistics or logic"
       ],
-      "pricing": { "model": "freemium", "note": "Free first chapter of each course plus daily challenges; Premium $30/mo or $20/mo billed annually, currently $14/mo on a back-to-school promotion; Family $40/mo for 6 seats" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free first chapter of each course plus daily challenges; Premium $30/mo, about a third less billed annually; Family $40/mo for 6 seats" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1746,8 +1746,8 @@
         "check a resume against ATS parsing",
         "keep several tailored versions of one resume"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan with 4 templates; $8/mo billed yearly at $96, or $24/mo monthly; free for students verified through ISIC, ITIC or UNiDAYS" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free plan with 4 templates; $8/mo billed yearly at $96, $18/mo quarterly, or $24/mo monthly; free for students verified through ISIC, ITIC or UNiDAYS" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1764,8 +1764,8 @@
         "tailor a resume to one posting",
         "keep notes and contacts per application"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan tracks up to 100 jobs; Pro $40/mo, $90 per quarter or $160 for six months", "paidFeatures": ["ai","tailor","tailoring"], "freeAccess": "Tracks up to 100 jobs free; AI resume tailoring requires Pro." },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free plan; Pro $40/mo, $90 per quarter or $160 for six months", "paidFeatures": ["ai","tailor","tailoring"], "freeAccess": "Tracks up to 100 jobs free; AI resume tailoring requires Pro." },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1782,8 +1782,8 @@
         "put an AI step inside a workflow",
         "replace a paid automation tool"
       ],
-      "pricing": { "model": "freemium", "note": "Free cloud tier with 100 credits/day; Plus $16/mo billed yearly; Team $166/mo; self-hosted community edition free" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free cloud tier with 1,000 credits/mo, up to 5 users; Plus $20/mo; Team $200/mo; self-hosted community edition free" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1800,8 +1800,8 @@
         "glue services together with a short script",
         "prototype a webhook backend"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier with up to 100 credits/mo; Basic $29/mo; Advanced $49/mo; Connect $99/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free for building and testing (no production); Startup $99/mo billed annually ($150 monthly)" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "advanced"
     },
     {
@@ -1818,8 +1818,8 @@
         "convert a PowerPoint into a zooming presentation",
         "show how ideas connect rather than follow"
       ],
-      "pricing": { "model": "freemium", "note": "Free Basic (presentations are public and watermarked, no PDF export); Standard $7/mo billed annually (500 Prezi AI credits); Plus $19/mo; Premium $29/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free Basic plan; Standard $7/mo, Plus $19/mo, Premium $29/mo (billed annually); student and educator plans" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
     },
     {
@@ -1829,15 +1829,15 @@
       "category": "presentations",
       "tagline": "Deck builder that writes your speaker notes too.",
       "description": "Generates a deck from a prompt and fills in speaker notes and talking points beside each slide, which is the part most deck builders leave empty. There is no free plan — a new account gets a few trial credits.",
-      "tags": ["paid", "beginner-friendly"],
+      "tags": ["paid", "beginner-friendly", "student-discount"],
       "useCases": [
         "generate a deck and its speaker notes together",
         "prepare talking points for a presentation",
         "build a deck from a questionnaire",
         "rehearse what to say per slide"
       ],
-      "pricing": { "model": "paid", "note": "No free plan (trial credits only); Pro $9.99/mo billed annually at $119.88/yr, $19.99/mo on the 3-month plan, $24.99 billed monthly" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "paid", "note": "No free plan (trial credits only); Pro $9.99/mo billed annually, $19.99/mo on the 3-month plan, $24.99 monthly; students 50% off" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1855,7 +1855,7 @@
         "get action items out of a discussion"
       ],
       "pricing": { "model": "freemium", "note": "Free (5 meeting transcripts/mo); Pro $15/user/mo billed annually ($19.75 monthly); Enterprise and Enterprise+ above that" },
-      "pricingChecked": "2026-09-07",
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1865,15 +1865,15 @@
       "category": "meetings",
       "tagline": "Transcription and translation in 50+ languages.",
       "description": "Transcribes live audio or uploaded files and can translate the transcript, which makes it the practical option for lectures in a second language. Exporting a transcript needs a paid plan.",
-      "tags": ["freemium", "beginner-friendly", "mobile"],
+      "tags": ["freemium", "beginner-friendly", "mobile", "student-discount"],
       "useCases": [
         "transcribe a lecture in another language",
         "translate a recording into English",
         "transcribe an uploaded audio file",
         "take notes in a call on your phone"
       ],
-      "pricing": { "model": "freemium", "note": "Free (no credit card, no transcript export); Pro $8.17/mo billed annually at $97.99/yr (1,800 min/mo, 5 h per recording); Business $16.67/mo billed annually at $199.99/yr" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free (120 min/mo, 3 min per conversation); Pro $8.17/mo billed annually at $97.99/yr; Business $16.67/mo billed annually; 50% education discount" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1883,15 +1883,15 @@
       "category": "meetings",
       "tagline": "Notes and action items, with or without a bot in the call.",
       "description": "Produces speaker-labeled notes and pulls out action items, and captures in-person conversations from a phone as well as online calls. The free plan keeps 30 days of meeting history.",
-      "tags": ["freemium", "beginner-friendly", "mobile"],
+      "tags": ["freemium", "beginner-friendly", "mobile", "student-discount"],
       "useCases": [
         "take notes in an in-person meeting",
         "get action items out of a call",
         "record a meeting without a bot joining it",
         "share a summary with people who missed it"
       ],
-      "pricing": { "model": "freemium", "note": "Free (30-day meeting history, limited automations); Pro $15/user/mo; Business $25/user/mo; Enterprise $35/user/mo" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free (30-day meeting history); Pro $15/user/mo; Business $25/user/mo; Enterprise $35/user/mo; 50% off for students" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1908,8 +1908,8 @@
         "rehearse a presentation and get feedback",
         "check your pacing before a talk"
       ],
-      "pricing": { "model": "freemium", "note": "Starter free (5 roleplays total, no credit card); Pro $8/mo billed annually; Advanced $20/mo billed annually" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Starter free (5 lifetime roleplays, no credit card); Pro $8/mo billed annually; Advanced $20/mo billed annually" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1926,8 +1926,8 @@
         "find roles matched to your profile",
         "apply to more jobs in less time"
       ],
-      "pricing": { "model": "freemium", "note": "Free (unlimited autofill, job matches and application tracker); Simplify+ adds tailored resumes and cover letters and is priced only inside the app" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free for job seekers (matches, autofill and application tracker); Simplify+ adds AI-tailored resumes and is priced inside the app" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     },
     {
@@ -1944,8 +1944,117 @@
         "build a resume from a template",
         "get a second opinion on your wording"
       ],
-      "pricing": { "model": "paid", "note": "Free plan is a 7-day trial with Enhancv branding; Pro $23/mo billed quarterly at $69, from $16.50/mo on longer terms" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "paid", "note": "Free plan is a 7-day trial with Enhancv branding; Pro from $16.50/mo" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "beginner"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/product/claude-code",
+      "category": "coding",
+      "tagline": "Anthropic's coding agent for your terminal, IDE and the web.",
+      "description": "Hand it a bug fix, a test suite or a multi-file change and it reads the repository, edits files and runs commands, while you steer and review from the terminal, VS Code, JetBrains or the web.",
+      "tags": ["paid", "advanced"],
+      "useCases": [
+        "fix a bug across several files from the terminal",
+        "write and run tests for an existing codebase",
+        "understand an unfamiliar repository",
+        "hand off a long refactor to an AI agent"
+      ],
+      "pricing": { "model": "paid", "note": "No free access (not on Claude's free tier); included with Claude Pro at $20/mo ($17/mo annually) and Max from $100/mo" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "advanced",
+      "setup": "Needs a paid Claude plan; runs in a terminal or IDE against a local repository."
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "url": "https://chatgpt.com/codex/",
+      "category": "coding",
+      "tagline": "OpenAI's coding agent, included with ChatGPT plans.",
+      "description": "A coding agent that works in your terminal and IDE or runs tasks in cloud environments while you are away, then reports back with changes to review. Usage comes with your ChatGPT plan.",
+      "tags": ["freemium", "advanced"],
+      "useCases": [
+        "delegate a coding task and review the result",
+        "fix a bug across several files from the terminal",
+        "run coding tasks in the cloud while away",
+        "add a feature to an existing repository"
+      ],
+      "pricing": { "model": "freemium", "note": "Free tier includes limited Codex access via ChatGPT Free; Go $8/mo; Plus $20/mo; Pro from $100/mo for higher limits" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "advanced"
+    },
+    {
+      "id": "bing-image-creator",
+      "name": "Bing Image Creator",
+      "url": "https://www.bing.com/images/create",
+      "category": "image",
+      "tagline": "Free AI image generator from Microsoft.",
+      "description": "Type a prompt and get images in seconds, free with a Microsoft account: a handful of fast creations each day and unlimited ones at standard speed. Guests can try it without signing in.",
+      "tags": ["free", "beginner-friendly"],
+      "useCases": [
+        "generate an image for a class project",
+        "make a quick illustration for slides",
+        "try AI image generation without paying",
+        "create concept art from a description"
+      ],
+      "pricing": { "model": "free", "note": "Free with a Microsoft account (10 fast creations, unlimited in standard mode); Microsoft Rewards adds more" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "beginner"
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "url": "https://www.zotero.org",
+      "category": "research",
+      "tagline": "Free, open-source reference manager that formats your citations.",
+      "description": "Save papers and web pages with one click from the browser, organize them into collections and annotate PDFs, then insert citations and a formatted bibliography into Word or Google Docs in thousands of styles. Built by a nonprofit.",
+      "tags": ["freemium", "beginner-friendly", "browser-extension"],
+      "useCases": [
+        "format citations and a bibliography automatically",
+        "save sources from the browser while researching",
+        "keep every source for a thesis in one library",
+        "annotate and search your PDF library"
+      ],
+      "pricing": { "model": "freemium", "note": "Free and open source with 300 MB of sync storage; more storage $20/yr (2 GB), $60/yr (6 GB) or $120/yr (unlimited)" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "beginner"
+    },
+    {
+      "id": "anki",
+      "name": "Anki",
+      "url": "https://apps.ankiweb.net",
+      "category": "learning",
+      "tagline": "Free, open-source flashcards built on spaced repetition.",
+      "description": "Flashcards that schedule each review just before you would forget, so long-term memorization takes less time. Supports images, audio and LaTeX, has thousands of shared decks, and syncs free through AnkiWeb.",
+      "tags": ["freemium", "advanced", "mobile"],
+      "useCases": [
+        "memorize vocabulary or terms for the long run",
+        "study for exams with spaced repetition",
+        "use shared flashcard decks for a course",
+        "review flashcards on your phone"
+      ],
+      "pricing": { "model": "freemium", "note": "Free on desktop, web and Android (AnkiDroid) with free sync; the official iOS app, AnkiMobile, is a paid purchase" },
+      "pricingChecked": "2026-10-19",
+      "skillLevel": "intermediate"
+    },
+    {
+      "id": "knowt",
+      "name": "Knowt",
+      "url": "https://knowt.com",
+      "category": "learning",
+      "tagline": "Free Quizlet alternative that turns notes and lectures into flashcards.",
+      "description": "Make flashcards yourself or have AI build them from notes, PDFs, slides or a recorded lecture, then study with a free Learn mode, practice tests, spaced repetition and games. Can import Quizlet sets.",
+      "tags": ["free", "beginner-friendly", "mobile"],
+      "useCases": [
+        "turn lecture notes into flashcards",
+        "study with a free Learn mode",
+        "make a practice test from a PDF",
+        "record a lecture and get notes"
+      ],
+      "pricing": { "model": "free", "note": "Free flashcards with unlimited Learn mode, practice tests, spaced repetition and games" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "beginner"
     }
   ]

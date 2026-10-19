@@ -76,7 +76,7 @@ optional editorial pricing summary must retain billing conditions and limits.
 
 - `categories` — id + label registry (13 categories); each tool has one `category`
 - `tags` — allowed tag vocabulary; each tool has a subset in `tags`
-- `tools` — the catalog (106 tools). Match-relevant fields: `tags`, `useCases`,
+- `tools` — the catalog (112 tools). Match-relevant fields: `tags`, `useCases`,
   `tagline`, `description`.
 
 Per-tool fields: `id`, `name`, `url`, `category`, `tagline`, `description`,
@@ -114,10 +114,10 @@ npm run stale        # listings by age, oldest first; `-- 90` to filter
 npm run links        # every catalog URL: dead, moved, or behind bot protection
 ```
 
-Nineteen of the listed sites answer any link check with a challenge page, so
+Eighteen of the listed sites answer any link check with a challenge page, so
 they can never be verified automatically. That set lives in
 `data/link-baseline.json` and the check reports the *difference* — printing
-the same nineteen every week is noise, and noise is where a real change
+the same eighteen every week is noise, and noise is where a real change
 hides. A tool that starts or stops being blocked fails the run, because a
 challenge page is also what a moved URL looks like from here. When the change
 is expected, record it:
