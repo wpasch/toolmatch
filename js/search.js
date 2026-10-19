@@ -1,6 +1,6 @@
 // Task matching for the hero search.
 //
-// The catalog is 106 hand-checked tools, not a web index, so this leans on a
+// The catalog is 112 hand-checked tools, not a web index, so this leans on a
 // curated vocabulary rather than anything statistical. Three deliberate
 // choices:
 //
@@ -174,7 +174,7 @@ const FIELDS = [
   ["description", 1],
 ];
 
-// Tokenising 106 tools on every keystroke would be wasteful, so the index is
+// Tokenising 112 tools on every keystroke would be wasteful, so the index is
 // built once when the catalog loads.
 // Restrictions are editorial catalog fields, never inferred from a price label.
 export function hasFreeTask(tool, query = "") {

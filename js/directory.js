@@ -125,7 +125,7 @@ export function writeHistory(href, mode = "push") {
 
 // A shared ?tool= link wins over filters that would hide the card, which
 // left the address bar describing a state the page was no longer in —
-// category=career&price=paid while the chips read "Everything (106)". The
+// category=career&price=paid while the chips read "Everything (112)". The
 // filters go from the URL too. The tool stays: it is what was shared.
 export function linkedToolUrl(href, id) {
   const url = new URL(directoryUrl(href, { category: "all", price: "any", query: "" }));
