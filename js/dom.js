@@ -35,8 +35,10 @@ export function safeUrl(raw) {
 //     Copilot's own mascot mark.
 //   - chatgpt: service returned OpenAI's org-level mark — swapped for the
 //     actual ChatGPT app icon, which matches the product being listed.
-//   - windsurf: service returned an unrelated hexagon icon — fetched
-//     directly from windsurf.com/favicon.ico instead.
+//   - windsurf: service returned an unrelated hexagon icon. Windsurf was
+//     renamed Devin Desktop in 2026; this is devin.ai/icon.png, fetched
+//     directly and scaled to 128px. The id stays "windsurf", matching this
+//     file.
 // Those five sit in assets/logos/ alongside the rest, named by tool id like
 // every other icon, so no special case is needed to serve them.
 //

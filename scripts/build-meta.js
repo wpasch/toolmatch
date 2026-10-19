@@ -10,6 +10,7 @@
 // the committed files no longer match what it would produce.
 
 import { readFile, writeFile } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
 import { SITE_URL } from "./site.js";
 
 const root = new URL("../", import.meta.url);
@@ -119,7 +120,10 @@ export function replaceJsonLd(html, block) {
 }
 
 // Running the file writes; importing it does not.
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL rather than a hand-built file:// string: the hand-built one
+// never matched in a checkout whose path contains a space, so the script
+// silently did nothing.
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const data = JSON.parse(await readFile(new URL("data/tools.json", root), "utf8"));
   const html = await readFile(new URL("index.html", root), "utf8");
 

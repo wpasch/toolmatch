@@ -52,7 +52,7 @@ function freeClause(pricing) {
 
 // A field returns null where the catalog holds nothing for that tool. Rows
 // that come back null for every tool on screen are dropped rather than
-// printed as a line of apologies: `setup` exists on 8 of 107 tools, so
+// printed as a line of apologies: `setup` exists on 8 of 106 tools, so
 // "Setup requirements not yet recorded." was almost always the whole row.
 const FIELDS = [
   ["Best for", (tool) => tool.tagline],

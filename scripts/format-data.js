@@ -17,6 +17,7 @@
 // for — tags, pricing — stay on one line each.
 
 import { readFile, writeFile } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
 
 const root = new URL("../", import.meta.url);
 
@@ -90,7 +91,10 @@ export function formatCatalog(data) {
 
 // Importing this file must not rewrite the catalog — validate-data.js needs
 // formatCatalog to compare against, not to apply.
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL rather than a hand-built file:// string: the hand-built one
+// never matched in a checkout whose path contains a space, so the script
+// silently did nothing.
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const file = new URL("data/tools.json", root);
   const before = await readFile(file, "utf8");
   const after = formatCatalog(JSON.parse(before));
