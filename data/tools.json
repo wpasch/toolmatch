@@ -1,5 +1,5 @@
 {
-  "meta": { "version": 1, "updated": "2026-09-07" },
+  "meta": { "version": 1, "updated": "2026-10-19" },
 
   "categories": [
     { "id": "chat-assistant", "label": "Chat Assistants" },
@@ -88,10 +88,10 @@
     },
     {
       "id": "notebooklm",
-      "name": "NotebookLM",
-      "url": "https://notebooklm.google.com",
+      "name": "Gemini Notebook",
+      "url": "https://notebook.google.com",
       "category": "research",
-      "tagline": "Upload your sources and ask questions grounded only in them.",
+      "tagline": "Upload your sources and ask questions grounded only in them (formerly NotebookLM).",
       "description": "A study tool that answers questions using only the documents you upload, with citations back to the exact passage. Can also generate summaries and audio overviews.",
       "tags": ["freemium", "beginner-friendly"],
       "useCases": [
@@ -233,7 +233,7 @@
     {
       "id": "microsoft-copilot",
       "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com",
+      "url": "https://copilot.com",
       "category": "chat-assistant",
       "tagline": "Microsoft's AI assistant, built into Windows and Office apps.",
       "description": "A general assistant for writing, summarizing, and image generation, with a paid tier that adds AI features inside Word, Excel, PowerPoint, and Outlook.",
@@ -376,11 +376,11 @@
     },
     {
       "id": "windsurf",
-      "name": "Windsurf",
-      "url": "https://windsurf.com",
+      "name": "Devin Desktop",
+      "url": "https://devin.ai/desktop",
       "category": "coding",
-      "tagline": "AI code editor built around a multi-file agent (formerly Codeium).",
-      "description": "A VS Code-style editor with unlimited autocomplete on the free tier and an agent, Cascade, that plans and applies changes across files. Competes directly with Cursor.",
+      "tagline": "AI code editor for running coding agents (formerly Windsurf).",
+      "description": "A VS Code-style editor with unlimited autocomplete on the free tier, plus a command center for planning, delegating, and reviewing work by local and cloud coding agents. Competes directly with Cursor.",
       "tags": ["freemium", "advanced"],
       "useCases": [
         "make coordinated edits across many files",
@@ -388,27 +388,9 @@
         "understand and navigate a large codebase",
         "build features with an AI agent"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (unlimited autocomplete, limited agent quota); Pro $20/mo; Teams $40/user/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (unlimited autocomplete, light agent quota); Pro $20/mo; Max $200/mo; Teams $80/mo + $40/seat" },
+      "pricingChecked": "2026-10-19",
       "skillLevel": "intermediate"
-    },
-    {
-      "id": "tabnine",
-      "name": "Tabnine",
-      "url": "https://www.tabnine.com",
-      "category": "coding",
-      "tagline": "Privacy-focused AI code completion for teams.",
-      "description": "An AI coding assistant that emphasizes code privacy, on-prem/self-hosted options, and not training on your code. Aimed at companies with compliance requirements.",
-      "tags": ["paid", "team", "advanced", "api"],
-      "useCases": [
-        "get code completions without sending code to third parties",
-        "self-host an AI assistant on company infrastructure",
-        "keep AI suggestions consistent with a team's codebase",
-        "meet compliance requirements for AI tooling"
-      ],
-      "pricing": { "model": "paid", "note": "No free plan since 2024; Dev $12/user/mo; Code Assistant $39/user/mo" },
-      "pricingChecked": "2026-09-03",
-      "skillLevel": "advanced"
     },
     {
       "id": "v0",

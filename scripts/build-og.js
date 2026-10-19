@@ -19,6 +19,7 @@ import { extname } from "node:path";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 const WIDTH = 1200;
 const HEIGHT = 630; // what every crawler expects; do not change one without the other
@@ -95,7 +96,10 @@ const child = spawn(
     "--no-default-browser-check",
     `--window-size=${WIDTH},${HEIGHT}`,
     `--user-data-dir=${profile}`,
-    `--screenshot=${output.pathname}`,
+    // fileURLToPath, not .pathname: the pathname is percent-encoded, so in a
+    // checkout with a space in its path Chrome wrote to a folder that does
+    // not exist and the run timed out.
+    `--screenshot=${fileURLToPath(output)}`,
     `http://127.0.0.1:${port}/scripts/og-card.html`,
   ],
   { stdio: ["ignore", "ignore", "pipe"] }

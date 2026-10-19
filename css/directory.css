@@ -110,7 +110,7 @@
 
 /* ---------- Grouped catalog ---------- */
 /* The headings are what make a 14,700px list navigable: something to scroll
-   past and recognise, rather than 107 undifferentiated cards. Generous space
+   past and recognise, rather than 106 undifferentiated cards. Generous space
    above each one and almost none below, so a heading reads as belonging to
    the grid under it rather than floating between two. */
 .tool-group + .tool-group {
