@@ -1988,7 +1988,7 @@
     {
       "id": "bing-image-creator",
       "name": "Bing Image Creator",
-      "url": "https://www.bing.com/images/create",
+      "url": "https://www.bing.com/images/create/ai-image-generator",
       "category": "image",
       "tagline": "Free AI image generator from Microsoft.",
       "description": "Type a prompt and get images in seconds, free with a Microsoft account: a handful of fast creations each day and unlimited ones at standard speed. Guests can try it without signing in.",
