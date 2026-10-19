@@ -89,7 +89,7 @@
     {
       "id": "notebooklm",
       "name": "NotebookLM",
-      "url": "https://notebooklm.google.com",
+      "url": "https://notebook.google.com",
       "category": "research",
       "tagline": "Upload your sources and ask questions grounded only in them.",
       "description": "A study tool that answers questions using only the documents you upload, with citations back to the exact passage. Can also generate summaries and audio overviews.",
@@ -233,7 +233,7 @@
     {
       "id": "microsoft-copilot",
       "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com",
+      "url": "https://copilot.com",
       "category": "chat-assistant",
       "tagline": "Microsoft's AI assistant, built into Windows and Office apps.",
       "description": "A general assistant for writing, summarizing, and image generation, with a paid tier that adds AI features inside Word, Excel, PowerPoint, and Outlook.",
