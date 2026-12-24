@@ -722,7 +722,7 @@
       "url": "https://designer.microsoft.com",
       "category": "design",
       "tagline": "Free Canva-style design app with AI generation built in.",
-      "description": "A graphic design tool for social posts, invitations, and marketing graphics, using DALL·E 3 for image generation. Free with a Microsoft account, with monthly AI credit limits.",
+      "description": "A graphic design tool for social posts, invitations, and marketing graphics, with built-in AI image generation. Free to use with a Microsoft account.",
       "tags": ["freemium", "beginner-friendly"],
       "useCases": [
         "design social media posts",
@@ -730,8 +730,8 @@
         "generate images for a graphic",
         "create quick marketing visuals"
       ],
-      "pricing": { "model": "freemium", "note": "Free with a Microsoft account (15 AI credits/mo; 60 for Microsoft 365 subscribers)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free with a Microsoft account; a subscription may be required to create more frequently" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
@@ -748,8 +748,8 @@
         "generate a scene behind a product",
         "batch-edit a set of images"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan (watermark, 100 exports/mo, no commercial use); Pro ~$7.50/mo, Max ~$20.99/mo" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free plan (watermark, 100 exports/mo, no commercial use); Pro $7.50/mo billed yearly, $12.99 monthly; Max $20.99/mo billed yearly, $34.99 monthly" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
@@ -1274,8 +1274,8 @@
         "build a shutdown-and-plan daily routine",
         "time-box work onto your calendar"
       ],
-      "pricing": { "model": "paid", "note": "No free tier; 14-day trial; ~$20/mo or ~$16-17/mo annually; student discount available" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "paid", "note": "No free tier; 14-day trial; $22/mo, or $17/mo billed annually; student discount for enrolled college students on request" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
@@ -1684,16 +1684,16 @@
       "url": "https://krisp.ai",
       "category": "meetings",
       "tagline": "Strips background noise from calls and takes the notes.",
-      "description": "Removes background noise from both sides of a call in any app, and transcribes with AI meeting notes. The free plan gives an hour of noise cancellation a day, which covers most days of classes.",
-      "tags": ["freemium", "beginner-friendly"],
+      "description": "Removes background noise from both sides of a call in any app, and transcribes with AI meeting notes. A 7-day trial needs no credit card.",
+      "tags": ["paid", "beginner-friendly"],
       "useCases": [
         "join a call from a noisy room",
         "cut keyboard and traffic noise on a call",
         "get a transcript of a meeting",
         "take notes without a bot joining the call"
       ],
-      "pricing": { "model": "freemium", "note": "Free plan with 60 min/day noise cancellation and 2 AI notes/day; Pro from $8/mo billed annually, $16/mo monthly" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "paid", "note": "7-day free trial; Core $8/user/mo billed annually, $16 monthly; Advanced $15/user/mo billed annually, $30 monthly" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
