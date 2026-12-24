@@ -1292,8 +1292,8 @@
         "use community-built specialized bots",
         "switch models without separate subscriptions"
       ],
-      "pricing": { "model": "freemium", "note": "Free tier (limited daily); Starter $4.99/mo, Premium $19.99/mo (points-metered)" },
-      "pricingChecked": "2026-09-03",
+      "pricing": { "model": "freemium", "note": "Free tier (limited daily); paid plans $4.99/mo or $49.99/yr (10K points/day), $19.99/mo or $199.99/yr (660K points/month), larger plans up to $249.99/mo; US prices before tax" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
