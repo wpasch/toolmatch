@@ -1710,8 +1710,8 @@
         "get step-by-step help in maths or science",
         "look up a textbook solution"
       ],
-      "pricing": { "model": "freemium", "note": "Free with ads and a question limit; Plus and Tutor are in-app subscriptions whose price varies by region and store" },
-      "pricingChecked": "2026-09-07",
+      "pricing": { "model": "freemium", "note": "Free Basic plan; Plus and Tutor are monthly or annual subscriptions whose price varies by platform, with Plus adding unlimited, uninterrupted access; 7-day trial for first-time users renews into a paid plan (on the web, cancel 24 hours ahead); no refunds once a subscription starts" },
+      "pricingChecked": "2026-12-24",
       "skillLevel": "beginner"
     },
     {
