@@ -5,4 +5,4 @@
 // and a social card that points at the wrong origin fails silently. Changing
 // hosts means changing this line and running `npm run meta`; validate-data.js
 // fails if index.html disagrees with it.
-export const SITE_URL = "https://wpasch.github.io/ToolMatch/";
+export const SITE_URL = "https://toolmatch-puce.vercel.app/";
